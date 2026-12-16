@@ -72,6 +72,34 @@ header {
   font-size: 27px;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.fb-link {
+  width: 40px;
+  height: 40px;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #1877f2;
+  text-decoration: none;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+}
+
+.fb-link:hover {
+  background: rgba(24, 119, 242, 0.1);
+  transform: scale(1.06);
+}
+
+.fb-link svg {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+
 .score {
   background: #fff0bc;
   border: 1px solid #f3dfa1;
@@ -727,6 +755,20 @@ p {
 
   .option {
     min-height: 95px;
+  }
+
+  .header-actions {
+    gap: 6px;
+  }
+
+  .fb-link {
+    width: 36px;
+    height: 36px;
+  }
+
+  .fb-link svg {
+    width: 26px;
+    height: 26px;
   }
 
   .score {
