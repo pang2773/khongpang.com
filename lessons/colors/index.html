@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>มหัศจรรย์แห่งสี — Little L's Learning Land</title>
+  <meta name="description" content="ฟังเสียงแล้วเลือกสีที่ถูกต้อง (ภาษาจีน • อายุแนะนำ 3–6 ปี) เล่นสนุก ไม่จับเวลา ไม่มีโฆษณา ที่ Little L's Learning Land">
+  <link rel="canonical" href="https://www.khongpang.com/lessons/colors/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Little L's Learning Land">
+  <meta property="og:locale" content="th_TH">
+  <meta property="og:url" content="https://www.khongpang.com/lessons/colors/">
+  <meta property="og:title" content="🎨 มหัศจรรย์แห่งสี — Little L's Learning Land">
+  <meta property="og:description" content="ฟังเสียงแล้วเลือกสีที่ถูกต้อง (ภาษาจีน • อายุแนะนำ 3–6 ปี) เล่นสนุก ไม่จับเวลา ไม่มีโฆษณา">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <header>
+    <a class="brand" id="homeLogo" href="../../" aria-label="กลับหน้าแรก">
+      <span class="logo">🦕</span>
+      <span>Little L's<br>Learning Land</span>
+    </a>
+    <div class="score" id="totalScore">⭐ 0 ดาว</div>
+  </header>
+  <main class="wrap" id="app"></main>
+  <script type="module">
+    import { mountLessonPage } from '../../js/lesson-page.js';
+    import lesson from '../../js/lessons/colors.js';
+    mountLessonPage(lesson);
+  </script>
+</body>
+</html>
