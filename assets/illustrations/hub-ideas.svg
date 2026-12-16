@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" fill="none">
+  <rect width="320" height="190" rx="22" fill="#DFF2FF"/>
+  <circle cx="160" cy="96" r="74" fill="#C4E7FF" opacity="0.7"/>
+
+  <!-- Glowing Storybook Idea Lightbulb -->
+  <g transform="translate(116 24)">
+    <circle cx="44" cy="52" r="46" fill="#FFF3B8" opacity="0.7"/>
+    <path d="M44 14c-21 0-36 16-36 36 0 13 7 24 16 31 3 3 5 7 6 12h28c1-5 3-9 6-12 9-7 16-18 16-31 0-20-15-36-36-36Z" fill="#FFD95E" stroke="#234136" stroke-width="2.7" stroke-linejoin="round"/>
+    <!-- Cute sparkle inside bulb -->
+    <path d="M44 34l4.2 9.4 9.4 4.2-9.4 4.2-4.2 9.4-4.2-9.4-9.4-4.2 9.4-4.2 4.2-9.4Z" fill="#FFFFFF"/>
+    <!-- Base -->
+    <rect x="28" y="93" width="32" height="11" rx="5" fill="#E3EDF5" stroke="#234136" stroke-width="2.4"/>
+    <rect x="31" y="104" width="26" height="10" rx="5" fill="#C7D9E8" stroke="#234136" stroke-width="2.4"/>
+    <path d="M36 114c2 5 14 5 16 0" fill="#8FAAC0" stroke="#234136" stroke-width="2.2"/>
+    <!-- Rays -->
+    <g stroke="#FFB830" stroke-width="3.2" stroke-linecap="round">
+      <line x1="44" y1="-2" x2="44" y2="5"/>
+      <line x1="-2" y1="48" x2="5" y2="48"/>
+      <line x1="83" y1="48" x2="90" y2="48"/>
+      <line x1="9" y1="14" x2="15" y2="20"/>
+      <line x1="79" y1="14" x2="73" y2="20"/>
+    </g>
+  </g>
+
+  <!-- Paper Airplane -->
+  <g transform="translate(222 44) rotate(12)">
+    <path d="M4 26L56 4 38 46 25 32 4 26Z" fill="#FFFFFF" stroke="#234136" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M56 4L25 32" stroke="#6BC1F0" stroke-width="2.2"/>
+  </g>
+  <path d="M198 106c14-8 22-20 30-34" stroke="#53A8DB" stroke-width="2.4" stroke-dasharray="5 5" stroke-linecap="round"/>
+
+  <!-- Paint Palette -->
+  <g transform="translate(36 100) rotate(-10)">
+    <path d="M32 6c20 0 34 12 34 26 0 10-7 16-14 16-4 0-6 2-6 6 0 6-6 10-14 10C14 64 2 52 2 34 2 18 15 6 32 6Z" fill="#FFF7DF" stroke="#234136" stroke-width="2.4"/>
+    <circle cx="18" cy="28" r="5.5" fill="#FF7E6B"/>
+    <circle cx="32" cy="19" r="5.5" fill="#FFD15C"/>
+    <circle cx="48" cy="25" r="5.5" fill="#63CD8C"/>
+    <circle cx="22" cy="45" r="5.5" fill="#9E82F2"/>
+    <circle cx="45" cy="40" r="5" fill="#DFF2FF" stroke="#234136" stroke-width="2"/>
+  </g>
+</svg>

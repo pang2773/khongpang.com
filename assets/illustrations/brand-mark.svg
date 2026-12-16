@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="18" fill="#FFF3C4"/>
+  <!-- Rainbow arc -->
+  <path d="M13 38a19 19 0 0 1 38 0" stroke="#FF7E6B" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M18 38a14 14 0 0 1 28 0" stroke="#FFD15C" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M23 38a9 9 0 0 1 18 0" stroke="#53C18E" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Open storybook -->
+  <path d="M11 38c6-3 14-3 21 2 7-5 15-5 21-2v13c-6-3-14-3-21 2-7-5-15-5-21-2V38Z" fill="#FFFFFF" stroke="#234136" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M32 40v13" stroke="#234136" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M16 43c3-1 7-1 10 1M16 47c3-1 7-1 10 1M48 43c-3-1-7-1-10 1M48 47c-3-1-7-1-10 1" stroke="#89C9A9" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Star sparkle -->
+  <path d="M32 10l2.1 4.6 5 .6-3.7 3.4 1 4.9L32 21l-4.4 2.5 1-4.9-3.7-3.4 5-.6L32 10Z" fill="#FFB830" stroke="#234136" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

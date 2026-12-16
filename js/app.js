@@ -72,7 +72,7 @@ function home() {
         entries
           .map(
             l =>
-              `<a class="tile" data-game="${l.id}" href="lessons/${l.id}/">` +
+              `<a class="tile" data-game="${l.id}" href="../lessons/${l.id}/">` +
               `<div class="art" style="background:${l.color}">${l.art}</div>` +
               '<div class="tilebody">' +
               `<div class="tilemeta"><span class="tag">${l.tag}</span><span class="age-badge">${l.age.join('–')} ปี</span></div>` +

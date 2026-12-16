@@ -1,7 +1,7 @@
 import { loadScores, saveStars, updateScoreDisplay, speak } from './utils.js';
 import { mountLessonShareBar } from './share.js';
 
-export function mountLessonPage(lesson, { homeUrl = '../../' } = {}) {
+export function mountLessonPage(lesson, { homeUrl = '../../learning-land/' } = {}) {
   const app = document.querySelector('#app');
   const scores = loadScores();
   let timer = null;

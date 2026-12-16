@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDF4FF"/>
+      <stop offset="65%" stop-color="#FFF9E3"/>
+      <stop offset="100%" stop-color="#E7F8E8"/>
+    </linearGradient>
+    <linearGradient id="hillBack" x1="0" y1="200" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#9BE3B6"/>
+      <stop offset="100%" stop-color="#69C892"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="230" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6DD09A"/>
+      <stop offset="100%" stop-color="#3AA876"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Storybook frame background -->
+  <rect width="460" height="320" rx="32" fill="url(#sky)"/>
+
+  <!-- Cheerful Sun -->
+  <g transform="translate(382 64)">
+    <circle r="34" fill="#FFE680" opacity="0.55"/>
+    <circle r="24" fill="#FFC93C" stroke="#234136" stroke-width="2.6"/>
+    <g stroke="#FFB020" stroke-width="3.2" stroke-linecap="round">
+      <line x1="0" y1="-34" x2="0" y2="-41"/>
+      <line x1="0" y1="34" x2="0" y2="41"/>
+      <line x1="-34" y1="0" x2="-41" y2="0"/>
+      <line x1="34" y1="0" x2="41" y2="0"/>
+      <line x1="-24" y1="-24" x2="-29" y2="-29"/>
+      <line x1="24" y1="-24" x2="29" y2="-29"/>
+      <line x1="-24" y1="24" x2="-29" y2="29"/>
+      <line x1="24" y1="24" x2="29" y2="29"/>
+    </g>
+    <circle cx="-7" cy="-2" r="2.3" fill="#234136"/>
+    <circle cx="7" cy="-2" r="2.3" fill="#234136"/>
+    <path d="M-6 5c2.5 3.5 9.5 3.5 12 0" stroke="#234136" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="-12" cy="3" r="3" fill="#FF9282" opacity="0.7"/>
+    <circle cx="12" cy="3" r="3" fill="#FF9282" opacity="0.7"/>
+  </g>
+
+  <!-- Rainbow arch -->
+  <path d="M46 235a155 155 0 0 1 304 -22" stroke="#FF8577" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M60 237a141 141 0 0 1 278 -20" stroke="#FFD25A" stroke-width="14" stroke-linecap="round" opacity="0.95"/>
+  <path d="M74 239a127 127 0 0 1 252 -18" stroke="#68D29B" stroke-width="14" stroke-linecap="round" opacity="0.9"/>
+  <path d="M88 241a113 113 0 0 1 226 -16" stroke="#6BC1F0" stroke-width="13" stroke-linecap="round" opacity="0.9"/>
+
+  <!-- Fluffy Clouds -->
+  <g fill="#FFFFFF" stroke="#CBE7F5" stroke-width="2">
+    <path d="M42 74c0-10 8-18 18-18 2 0 4 .3 6 1 4-8 12-13 21-13 13 0 24 10 24 23 8 1 14 7 14 15 0 9-7 16-16 16H55c-8 0-13-6-13-14 0-4 0-7 0-10Z"/>
+    <path d="M262 56c0-7 6-13 13-13 2 0 3 .2 5 .8 3-6 9-9.8 16-9.8 10 0 18 7.5 18 17 6 1 10 5.5 10 11.5 0 6.5-5.5 11.5-12 11.5h-40c-6 0-10-4.5-10-10 0-3 0-5 0-8Z"/>
+  </g>
+
+  <!-- Rolling Storybook Hills -->
+  <path d="M0 228c68-36 146-32 228 6 76 34 152 24 232-22v108H0V228Z" fill="url(#hillBack)"/>
+  <path d="M0 264c95-36 196-28 292 8 62 23 118 22 168 2v46H0v-56Z" fill="url(#hillFront)"/>
+
+  <!-- Little meadow flowers -->
+  <g>
+    <circle cx="48" cy="272" r="5" fill="#FFF2A6"/><circle cx="48" cy="272" r="2.2" fill="#FF8C5A"/>
+    <circle cx="412" cy="264" r="5.5" fill="#FFD3E2"/><circle cx="412" cy="264" r="2.3" fill="#FF7E6B"/>
+    <circle cx="384" cy="285" r="4.5" fill="#FFFFFF"/><circle cx="384" cy="285" r="2" fill="#FFD15C"/>
+  </g>
+
+  <!-- Friendly Little Dino Peeking Behind the Storybook -->
+  <g transform="translate(274 114)">
+    <!-- Tail -->
+    <path d="M84 112c22-4 34-18 36-30-10 6-22 8-34 8" fill="#57C282" stroke="#234136" stroke-width="2.8" stroke-linejoin="round"/>
+    <!-- Back spikes -->
+    <path d="M72 32l11 3-6 10M82 48l11 5-7 9M88 66l11 7-8 8" fill="#FFD25A" stroke="#234136" stroke-width="2.3" stroke-linejoin="round"/>
+    <!-- Body & Neck -->
+    <path d="M24 122c0-26 8-48 16-68 4-10 4-24 12-34 8-10 26-10 34 0 8 10 4 24-4 31 6 14 14 34 14 68 0 12-72 15-72 3Z" fill="#63CD8C" stroke="#234136" stroke-width="2.8" stroke-linejoin="round"/>
+    <!-- Tummy patch -->
+    <path d="M34 116c2-20 8-38 14-48 9 0 16 14 17 48H34Z" fill="#DDF8DF"/>
+    <!-- Cute Face -->
+    <circle cx="52" cy="30" r="3.4" fill="#234136"/>
+    <circle cx="50.8" cy="28.8" r="1.1" fill="#FFFFFF"/>
+    <circle cx="44" cy="37" r="4.2" fill="#FF9888" opacity="0.75"/>
+    <path d="M48 41c4 3 10 3 14-1" stroke="#234136" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Little arm waving -->
+    <path d="M40 74c-12-4-19-12-20-18 6-2 15 2 22 9" fill="#63CD8C" stroke="#234136" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tiny floating heart -->
+    <path d="M22 22c-3-4-9-3-9 2 0 4 5 7 9 10 4-3 9-6 9-10 0-5-6-6-9-2Z" fill="#FF7E82" stroke="#234136" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Giant Open Storybook -->
+  <g transform="translate(106 168)">
+    <!-- Shadow -->
+    <ellipse cx="108" cy="112" rx="106" ry="14" fill="#277350" opacity="0.22"/>
+    <!-- Book hard cover -->
+    <path d="M8 32c32-12 68-10 100 8 32-18 68-20 100-8l8 74c-34-12-72-10-108 10-36-20-74-22-108-10l8-74Z" fill="#FF7E6B" stroke="#234136" stroke-width="2.8" stroke-linejoin="round"/>
+    <!-- Left & right pages -->
+    <path d="M16 24c30-12 64-10 92 8v74c-28-18-62-20-92-8V24Z" fill="#FFFDF7" stroke="#234136" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M200 24c-30-12-64-10-92 8v74c28-18 62-20 92-8V24Z" fill="#FFF9EA" stroke="#234136" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Page details: mini picture & lines -->
+    <rect x="30" y="34" width="58" height="32" rx="8" fill="#DDF3FF" stroke="#6BBCE8" stroke-width="2"/>
+    <circle cx="46" cy="48" r="6" fill="#FFD15C"/>
+    <path d="M34 62l14-12 11 9 10-8 15 11H34Z" fill="#63CD8C"/>
+    <path d="M32 76h54M32 85h42" stroke="#B7D2C5" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Right page stars & playful shapes -->
+    <path d="M148 38l3.5 7.5 8.2 1-6 5.6 1.6 8.1-7.3-4-7.3 4 1.6-8.1-6-5.6 8.2-1 3.5-7.5Z" fill="#FFC93C" stroke="#234136" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M126 75h56M126 84h44" stroke="#E0C89B" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Colorful Building Blocks (Left foreground) -->
+  <g transform="translate(36 184)">
+    <!-- Bottom Left Coral Block -->
+    <rect x="0" y="48" width="44" height="44" rx="10" fill="#FF8E7A" stroke="#234136" stroke-width="2.6"/>
+    <rect x="6" y="54" width="32" height="32" rx="6" fill="#FFB3A5" opacity="0.45"/>
+    <text x="22" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#234136">A</text>
+    <!-- Bottom Right Sky Block -->
+    <rect x="44" y="48" width="44" height="44" rx="10" fill="#73C6F2" stroke="#234136" stroke-width="2.6"/>
+    <rect x="50" y="54" width="32" height="32" rx="6" fill="#BCE6FC" opacity="0.45"/>
+    <text x="66" y="78" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#234136">1</text>
+    <!-- Top Yellow Block -->
+    <rect x="20" y="6" width="44" height="44" rx="10" fill="#FFD65A" stroke="#234136" stroke-width="2.6"/>
+    <rect x="26" y="12" width="32" height="32" rx="6" fill="#FFF0B3" opacity="0.5"/>
+    <text x="42" y="36" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="900" font-size="22" fill="#234136">ก</text>
+  </g>
+
+  <!-- Floating Storybook Sparkles Rising from Book -->
+  <g>
+    <path d="M196 116l4 9 9 4-9 4-4 9-4-9-9-4 9-4 4-9Z" fill="#FFC93C" stroke="#234136" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M150 132l2.6 5.4 5.4 2.6-5.4 2.6-2.6 5.4-2.6-5.4-5.4-2.6 5.4-2.6 2.6-5.4Z" fill="#FF8577"/>
+    <path d="M244 102l2.8 6 6 2.8-6 2.8-2.8 6-2.8-6-6-2.8 6-2.8 2.8-6Z" fill="#9E82F2"/>
+    <circle cx="174" cy="96" r="4.5" fill="#68D29B"/>
+    <circle cx="222" cy="134" r="4" fill="#6BC1F0"/>
+  </g>
+</svg>

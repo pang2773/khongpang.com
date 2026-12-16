@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" fill="none">
+  <rect width="320" height="190" rx="22" fill="#FFF3C7"/>
+  <!-- Soft pastel circle backdrop -->
+  <circle cx="160" cy="100" r="74" fill="#FFE694" opacity="0.65"/>
+
+  <!-- Back Worksheet -->
+  <g transform="translate(132 24) rotate(8)">
+    <rect width="102" height="126" rx="14" fill="#FFFFFF" stroke="#234136" stroke-width="2.5"/>
+    <rect x="14" y="16" width="74" height="14" rx="7" fill="#DDF3FF"/>
+    <circle cx="32" cy="54" r="10" fill="#FF8E7A"/>
+    <rect x="52" y="44" width="20" height="20" rx="4" fill="#63CD8C"/>
+    <polygon points="46,84 58,104 34,104" fill="#FFD15C"/>
+    <path d="M16 112h66" stroke="#D2DED8" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Front Worksheet -->
+  <g transform="translate(82 32) rotate(-5)">
+    <rect width="106" height="130" rx="14" fill="#FFFDF8" stroke="#234136" stroke-width="2.6"/>
+    <rect x="14" y="14" width="78" height="16" rx="8" fill="#FFE2D9"/>
+    <!-- Activity dots & lines -->
+    <circle cx="28" cy="50" r="8" fill="#FFD15C" stroke="#234136" stroke-width="2"/>
+    <circle cx="28" cy="76" r="8" fill="#6BC1F0" stroke="#234136" stroke-width="2"/>
+    <circle cx="28" cy="102" r="8" fill="#63CD8C" stroke="#234136" stroke-width="2"/>
+    <path d="M44 50c12 0 16 26 30 26" stroke="#FF7E6B" stroke-width="2.6" stroke-dasharray="5 4" stroke-linecap="round"/>
+    <rect x="74" y="44" width="16" height="12" rx="4" fill="#EAE2FF" stroke="#234136" stroke-width="1.8"/>
+    <rect x="74" y="70" width="16" height="12" rx="4" fill="#FFE8A8" stroke="#234136" stroke-width="1.8"/>
+    <rect x="74" y="96" width="16" height="12" rx="4" fill="#D5F4E2" stroke="#234136" stroke-width="1.8"/>
+  </g>
+
+  <!-- Chunky Yellow Pencil -->
+  <g transform="translate(210 92) rotate(32)">
+    <rect x="0" y="0" width="76" height="18" rx="6" fill="#FFB830" stroke="#234136" stroke-width="2.4"/>
+    <rect x="0" y="0" width="14" height="18" rx="5" fill="#FF8E9B" stroke="#234136" stroke-width="2.4"/>
+    <path d="M74 1l16 8-16 8V1Z" fill="#FFE6C2" stroke="#234136" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M84 6l6 3-6 3V6Z" fill="#234136"/>
+  </g>
+
+  <!-- Smiling Star Sticker -->
+  <g transform="translate(52 118)">
+    <path d="M20 0l5.6 12.2 13.4 1.6-9.9 9.1 2.6 13.1L20 29.6 8.3 36l2.6-13.1-9.9-9.1 13.4-1.6L20 0Z" fill="#FF8577" stroke="#234136" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="16" cy="18" r="1.6" fill="#234136"/>
+    <circle cx="24" cy="18" r="1.6" fill="#234136"/>
+    <path d="M17 22c1.6 1.8 4.4 1.8 6 0" stroke="#234136" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+</svg>
