@@ -1,4 +1,5 @@
 import { loadScores, saveStars, updateScoreDisplay, speak } from './utils.js';
+import { mountLessonShareBar } from './share.js';
 
 export function mountLessonPage(lesson, { homeUrl = '../../' } = {}) {
   const app = document.querySelector('#app');
@@ -76,5 +77,6 @@ export function mountLessonPage(lesson, { homeUrl = '../../' } = {}) {
   }
 
   window.addEventListener?.('pagehide', stop);
+  mountLessonShareBar(app, lesson.name);
   start();
 }

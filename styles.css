@@ -396,6 +396,80 @@ p {
   font-size: 46px;
 }
 
+.share-bar {
+  margin: 26px 0 0;
+  padding: 16px 20px;
+  background: var(--white);
+  border: 2px solid var(--line);
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.share-text {
+  font-weight: 800;
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.share-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 14px;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.share-btn:hover {
+  transform: translateY(-1px);
+}
+
+.share-fb {
+  background: #1877f2;
+  color: #fff;
+}
+
+.share-fb:hover {
+  background: #1466d1;
+}
+
+.share-copy {
+  background: #f3f7f0;
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.share-copy:hover {
+  background: #e8f1e3;
+}
+
+.share-copy.copied {
+  background: #dff3e6;
+  border-color: #9ed4b4;
+  color: #1f6b47;
+}
+
+.share-mount {
+  padding-top: 0;
+  margin-top: -12px;
+}
+
 .foot {
   margin: 28px 0 0;
   color: var(--muted);
@@ -830,6 +904,22 @@ p {
     flex: 1;
     padding: 9px 1px;
     font-size: clamp(22px, 7vw, 40px);
+  }
+
+  .share-bar {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 14px;
+  }
+
+  .share-buttons {
+    justify-content: center;
+  }
+
+  .share-btn {
+    flex: 1;
+    min-width: 130px;
   }
 }
 

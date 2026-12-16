@@ -1,5 +1,6 @@
 import { lessonList } from './lessons/index.js';
 import { loadScores, updateScoreDisplay } from './utils.js';
+import { shareBarHtml, bindShareBar } from './share.js';
 
 const gameTypes = ['All', 'Logic', 'Math', 'Thai', 'Chinese', 'English', 'Memory'];
 const ageRanges = [
@@ -88,6 +89,7 @@ function home() {
         '<p>ลองเปลี่ยนประเภทเกมหรือช่วงอายุเพื่อค้นหาเกมอื่น</p>' +
         '<button id="emptyReset" class="primary">ดูเกมทั้งหมด</button>' +
         '</div>') +
+    shareBarHtml('ชอบเว็บนี้ไหม? แชร์ให้เพื่อนมาเล่นด้วยกัน') +
     '<div class="foot">สำหรับการเล่นกับผู้ปกครอง • ไม่มีโฆษณา ไม่มีการสมัครสมาชิก</div>';
 
   app.querySelectorAll('[data-type]').forEach(btn => {
@@ -113,6 +115,7 @@ function home() {
   const emptyBtn = document.querySelector('#emptyReset');
   if (emptyBtn) emptyBtn.onclick = reset;
 
+  bindShareBar(app);
   updateScoreDisplay(scores);
 }
 
