@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Little L's Learning Land — ดินแดนเรียนรู้ของแอล</title>
+<style>
+:root{--ink:#253c35;--muted:#5e756b;--green:#31785b;--paper:#faf9f4;--line:#dfe7db;--white:#fff;--yellow:#fff0bc;--pink:#fce7ec}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans Thai",Tahoma,sans-serif;line-height:1.5}button{font:inherit;cursor:pointer;touch-action:manipulation;color:inherit}button:focus-visible{outline:3px solid #397da3;outline-offset:3px}button:disabled{cursor:default}header{max-width:1120px;margin:auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px} .brand{font-weight:900;display:flex;gap:10px;align-items:center;border:0;background:none;text-align:left;padding:0;font-size:18px}.logo{width:45px;height:45px;background:#dcebd1;border-radius:16px;display:grid;place-items:center;font-size:27px}.score{background:#fff0bc;border:1px solid #f3dfa1;border-radius:22px;padding:10px 17px;font-weight:800;white-space:nowrap}.wrap{max-width:1120px;margin:0 auto;padding:0 24px 36px}.hero{background:#deedd7;min-height:230px;position:relative;border-radius:30px;overflow:hidden;display:flex;align-items:center;padding:30px 36px;gap:10px}.heroText{z-index:1;max-width:62%}.eyebrow{font-size:13px;font-weight:800;letter-spacing:1.5px;color:#487958;text-transform:uppercase}h1{font-size:clamp(30px,5vw,49px);line-height:1.1;margin:12px 0 10px;letter-spacing:-1.3px}h2{line-height:1.25;margin:0}p{margin:8px 0}.hero p{color:#466b51}.heroArt{flex:1;min-width:100px;align-self:stretch;display:flex;align-items:center;justify-content:center;font-size:clamp(80px,16vw,155px);position:relative;filter:drop-shadow(0 9px 0 #bbd2b4)}.heroArt:after{content:"🌿 🥚";font-size:30px;position:absolute;bottom:8px;right:0}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin:30px 0 16px;gap:12px}.sectionhead h2{font-size:24px}.sub{color:var(--muted);font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile{background:white;border:1px solid var(--line);border-radius:22px;overflow:hidden;text-align:left;padding:0;box-shadow:0 3px 0 #e8eae2;transition:transform .16s,box-shadow .16s}.tile:hover{transform:translateY(-3px);box-shadow:0 7px 0 #e2e7dc}.art{height:136px;display:grid;place-items:center;font-size:66px;letter-spacing:-9px;position:relative}.art:after{content:"✦";position:absolute;right:17px;top:12px;color:#fff;font-size:23px}.tilebody{padding:17px}.tag{font-size:12px;background:#eef2ed;color:#547265;display:inline-block;padding:4px 9px;border-radius:20px;font-weight:700}.tile h3{margin:9px 0 2px;font-size:19px;line-height:1.25}.tile p{font-size:13px;color:var(--muted);margin:5px 0 12px}.play{font-weight:850;color:var(--green);display:flex;justify-content:space-between;align-items:center;border-top:1px solid #eef0ea;padding-top:12px}.filterbox{background:white;border:1px solid var(--line);border-radius:20px;padding:18px;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end}.filtergroup{display:flex;flex-direction:column;gap:9px;min-width:0}.filtergroup.types{flex:1 1 470px}.filterlabel{font-weight:800;font-size:14px;color:var(--ink)}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{background:#f5f8f3;border:1px solid #dbe6d9;border-radius:13px;padding:9px 13px;font-size:14px;font-weight:750;white-space:nowrap}.chip.active{background:var(--green);border-color:var(--green);color:white}.age-select{border:1px solid #dbe6d9;border-radius:13px;background:#f5f8f3;padding:10px 32px 10px 13px;color:var(--ink);font:inherit;font-size:14px;font-weight:750;min-width:145px;cursor:pointer}.filter-reset{border:0;background:none;color:var(--green);padding:10px 3px;font-size:14px;font-weight:750}.resultsbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 13px;color:var(--muted);font-size:14px}.tilemeta{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.age-badge{background:#fff1cd;color:#85631e;padding:4px 8px;font-size:12px;border-radius:20px;font-weight:800;white-space:nowrap}.empty-state{text-align:center;border:1px dashed #c6d7c5;background:#f4f8f1;padding:42px 20px;border-radius:23px}.empty-state h3{margin:8px 0}.empty-state p{color:var(--muted)}.empty-icon{font-size:46px}.foot{margin:28px 0 0;color:var(--muted);font-size:13px;text-align:center}.game{max-width:780px;margin:0 auto}.back{border:0;background:none;color:var(--green);font-weight:800;padding:10px 0;margin-bottom:10px}.gamehead{padding:18px 22px;background:#e0edd8;border-radius:22px;display:flex;align-items:center;justify-content:space-between;gap:12px}.gamehead h2{font-size:23px}.gameicon{font-size:43px}.progress{height:10px;margin:18px 0 7px;background:#e5eae1;border-radius:20px;overflow:hidden}.progress div{height:100%;background:#65a17d;border-radius:20px;transition:width .25s}.status{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;font-weight:700}.panel{margin-top:19px;padding:27px;background:white;border:1px solid var(--line);border-radius:26px;box-shadow:0 4px 0 #ebece4;text-align:center}.prompt{font-size:17px;color:var(--muted);margin-bottom:12px}.word{font-size:clamp(45px,8vw,72px);font-weight:850;line-height:1.2;margin:4px 0}.pinyin{font-size:21px;color:#5a7669}.sound,.hint,.secondary{border:1px solid #cfded1;background:#f6faf4;padding:10px 17px;border-radius:15px;font-weight:750;margin:10px 4px;color:#37684f}.options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 12px}.option{min-height:112px;border-radius:19px;border:2px solid #e3e9df;background:#f8faf5;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:clamp(34px,7vw,56px);padding:9px;transition:background .15s,transform .15s;line-height:1.2}.option:hover:not(:disabled){transform:translateY(-2px);border-color:#87b59b}.option.good{background:#e0f5dc;border-color:#64aa74}.option.bad{background:#ffe9d7;border-color:#e7a464}.option:disabled{opacity:1}.option .zh{font-size:clamp(30px,6vw,48px)}.option .small{font-size:16px;color:var(--muted);margin-top:5px}.feedback{min-height:60px;padding:12px;border-radius:15px;margin:13px 0 4px;font-weight:750}.feedback.good{background:#e5f5e2;color:#2d7846}.feedback.bad{background:#fff2e5;color:#945521}.primary{background:var(--green);color:white;border:0;border-radius:16px;font-weight:850;padding:15px 25px;min-width:160px;font-size:18px;box-shadow:0 3px 0 #22533f;margin-top:10px}.primary:hover{background:#256b4e}.counting{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;font-size:clamp(34px,7vw,55px);margin:18px auto;max-width:450px}.sequence{display:flex;align-items:center;justify-content:center;gap:8px;font-size:clamp(28px,6vw,50px);margin:25px 0}.seqitem{border-radius:14px;background:#f3f6f0;min-width:47px;padding:12px 5px}.blank{border:2px dashed #84a78e;color:#659375}.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:24px auto;max-width:480px}.memory button{border:2px solid #b9cfb4;background:#dfead9;color:#3e6d49;aspect-ratio:1;border-radius:17px;font-size:clamp(26px,6vw,47px);font-weight:850;transition:transform .15s}.memory button.open{background:#fff7df;border-color:#f0d885;color:var(--ink)}.memory button.matched{background:#e3f3e0;border-color:#78ac80;color:var(--ink)}.result{font-size:88px;line-height:1.3;margin:10px}.celebrate h2{font-size:30px}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:15px}.actions .secondary{margin:10px 0 0}.colorball{width:65px;height:65px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #aeb9a9;display:block}.shape-icon{width:min(100%,90px);height:auto;display:block}.audioNotice{font-size:13px;color:#8c5c20}.hidden{display:none!important}
+@media(max-width:700px){header{padding:15px 16px}.wrap{padding:0 16px 24px}.hero{padding:24px 19px;min-height:185px;border-radius:24px}.heroArt{font-size:80px}.heroArt:after{font-size:19px}.heroText{max-width:68%}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.art{height:100px;font-size:51px}.tilebody{padding:12px}.tile h3{font-size:16px}.tile p{font-size:12px}.panel{padding:20px 14px}.options{gap:8px}.option{min-height:95px}.score{font-size:14px;padding:7px 11px}.brand{font-size:15px}.logo{width:37px;height:37px}.gamehead{padding:14px}.gamehead h2{font-size:20px}.filterbox{padding:13px;gap:13px}.chip{padding:8px 10px;font-size:13px}.filtergroup.types{flex-basis:100%}.age-select{min-width:130px}.tilemeta .tag,.age-badge{font-size:11px}.colorball{width:50px;height:50px}.sequence{gap:4px}.seqitem{min-width:0;flex:1;padding:9px 1px;font-size:clamp(22px,7vw,40px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><button class="brand" id="homeLogo" aria-label="กลับหน้าแรก"><span class="logo">🦕</span><span>Little L's<br>Learning Land</span></button><div class="score" id="totalScore">⭐ 0 ดาว</div></header>
+<main class="wrap" id="app"></main>
+<script>
+'use strict';
+const lessons={
+ animals:{name:'ภารกิจไดโนเสาร์',icon:'🦕',art:'🦖 🥚',tag:'ภาษาจีน',desc:'จับคู่คำศัพท์สัตว์กับภาพ',color:'#dcebd5'},
+ colors:{name:'มหัศจรรย์แห่งสี',icon:'🎨',art:'🎨 🌈',tag:'ภาษาจีน',desc:'ฟังเสียงแล้วเลือกสีที่ถูกต้อง',color:'#f7e1eb'},
+ numbers:{name:'นักผจญภัยตัวเลข',icon:'🔢',art:'🍎 🍎',tag:'ภาษาจีน • คณิต',desc:'นับสิ่งของและเลือกตัวเลขจีน',color:'#f9e9bf'},
+ logic:{name:'นักสืบตัวจิ๋ว',icon:'🔎',art:'🔎 🧩',tag:'ตรรกะ',desc:'หาภาพที่หายไปจากลำดับ',color:'#dce9f6'},
+ memory:{name:'เปิดการ์ดจับคู่',icon:'🃏',art:'🃏 🐻',tag:'ความจำ',desc:'เปิดการ์ดเพื่อหาสัตว์คู่เหมือน',color:'#e8e0f5'},
+ body:{name:'สำรวจร่างกาย',icon:'👀',art:'👀 ✋',tag:'ภาษาจีน • 12 ข้อ',desc:'เรียนรู้คำศัพท์อวัยวะและร่างกาย',color:'#f7e4d5'},
+ shapes:{name:'อาณาจักรรูปทรง',icon:'🔺',art:'🔵 🔺',tag:'ภาษาจีน • 12 ข้อ',desc:'จับคู่ชื่อภาษาจีนกับรูปทรง 2 มิติ',color:'#e1e8fa'},
+ weather:{name:'นักสำรวจสภาพอากาศ',icon:'🌤️',art:'☁️ 🌈',tag:'ภาษาจีน • 12 ข้อ',desc:'เรียนรู้คำศัพท์สภาพอากาศ',color:'#e2f0f8'}
+};
+const gameMeta={
+ animals:{types:['Chinese'],age:[3,6]},
+ colors:{types:['Chinese'],age:[3,6]},
+ numbers:{types:['Math','Chinese'],age:[4,6]},
+ logic:{types:['Logic'],age:[4,7]},
+ memory:{types:['Logic','Memory'],age:[3,6]},
+ body:{types:['Chinese'],age:[3,6]},
+ shapes:{types:['Chinese','Math'],age:[4,7]},
+ weather:{types:['Chinese'],age:[4,7]}
+};
+const gameTypes=['All','Logic','Math','Thai','Chinese','English','Memory'];
+const ageRanges=[{value:'all',label:'ทุกช่วงอายุ'},{value:'3-4',label:'3–4 ปี'},{value:'5-6',label:'5–6 ปี'},{value:'7-8',label:'7–8 ปี'},{value:'9-12',label:'9–12 ปี'}];
+let activeType='All',activeAge='all';
+function filterGames(type=activeType,age=activeAge){
+ const bounds=age==='all'?null:age.split('-').map(Number);
+ return Object.entries(lessons).filter(([id])=>{
+  const meta=gameMeta[id];
+  return (type==='All'||meta.types.includes(type))&&(!bounds||(meta.age[0]<=bounds[1]&&meta.age[1]>=bounds[0]));
+ });
+}
+const animals=[
+ ['恐龍','kǒng lóng','ไดโนเสาร์','🦖'],['兔子','tù zi','กระต่าย','🐇'],['大象','dà xiàng','ช้าง','🐘'],['貓咪','māo mī','แมว','🐱'],['熊貓','xióng māo','แพนด้า','🐼'],['猴子','hóu zi','ลิง','🐒'],['獅子','shī zi','สิงโต','🦁'],['企鵝','qǐ é','เพนกวิน','🐧']
+];
+const colors=[['紅色','hóng sè','สีแดง','#e34e50'],['黃色','huáng sè','สีเหลือง','#f9cf47'],['藍色','lán sè','สีน้ำเงิน','#3480d9'],['綠色','lǜ sè','สีเขียว','#58a967'],['粉紅色','fěn hóng sè','สีชมพู','#f3a0c5'],['紫色','zǐ sè','สีม่วง','#9872c7'],['橘色','jú sè','สีส้ม','#ed963e'],['白色','bái sè','สีขาว','#fffefb']];
+const bodyParts=[
+ ['眼睛','yǎn jīng','ดวงตา','👀'],['耳朵','ěr duo','หู','👂'],['鼻子','bí zi','จมูก','👃'],['嘴巴','zuǐ ba','ปาก','👄'],['舌頭','shé tou','ลิ้น','👅'],['牙齒','yá chǐ','ฟัน','🦷'],['手','shǒu','มือ','✋'],['腳','jiǎo','เท้า','🦶'],['腿','tuǐ','ขา','🦵'],['手臂','shǒu bì','แขน','💪'],['頭','tóu','ศีรษะ','👤'],['心臟','xīn zàng','หัวใจ','🫀']
+];
+const shapes=[
+ ['圓形','yuán xíng','วงกลม','circle'],['正方形','zhèng fāng xíng','สี่เหลี่ยมจัตุรัส','square'],['三角形','sān jiǎo xíng','สามเหลี่ยม','triangle'],['長方形','cháng fāng xíng','สี่เหลี่ยมผืนผ้า','rectangle'],['橢圓形','tuǒ yuán xíng','วงรี','oval'],['菱形','líng xíng','สี่เหลี่ยมขนมเปียกปูน','diamond'],['星形','xīng xíng','รูปดาว','star'],['愛心形','ài xīn xíng','รูปหัวใจ','heart'],['月牙形','yuè yá xíng','รูปจันทร์เสี้ยว','crescent'],['五邊形','wǔ biān xíng','ห้าเหลี่ยม','pentagon'],['六邊形','liù biān xíng','หกเหลี่ยม','hexagon'],['梯形','tī xíng','สี่เหลี่ยมคางหมู','trapezoid']
+];
+const weather=[
+ ['晴天','qíng tiān','ท้องฟ้าแจ่มใส','☀️'],['多雲','duō yún','มีเมฆหลายก้อน','⛅'],['陰天','yīn tiān','ท้องฟ้าครึ้ม','☁️'],['下雨','xià yǔ','ฝนตก','🌧️'],['下雪','xià xuě','หิมะตก','🌨️'],['起霧','qǐ wù','มีหมอก','🌫️'],['颳風','guā fēng','ลมพัด','🌬️'],['雷雨','léi yǔ','ฝนฟ้าคะนอง','⛈️'],['彩虹','cǎi hóng','รุ้งกินน้ำ','🌈'],['炎熱','yán rè','อากาศร้อนจัด','🥵'],['寒冷','hán lěng','อากาศหนาวจัด','🥶'],['颱風','tái fēng','พายุไต้ฝุ่น','🌀']
+];
+const vocab={animals,colors,body:bodyParts,shapes,weather};
+const shapePaths={
+ circle:'<circle cx="50" cy="50" r="34"/>',
+ square:'<rect x="18" y="18" width="64" height="64"/>',
+ triangle:'<polygon points="50,10 90,84 10,84"/>',
+ rectangle:'<rect x="9" y="26" width="82" height="48"/>',
+ oval:'<ellipse cx="50" cy="50" rx="43" ry="26"/>',
+ diamond:'<polygon points="50,10 79,50 50,90 21,50"/>',
+ star:'<polygon points="50,8 62,36 92,39 70,60 77,91 50,75 23,91 30,60 8,39 38,36"/>',
+ heart:'<path d="M50 86C39 75 9 57 9 32C9 8 39 5 50 25C61 5 91 8 91 32C91 57 61 75 50 86Z"/>',
+ crescent:'<path d="M71 10a41 41 0 1 0 0 80 43 43 0 0 1 0-80Z"/>',
+ pentagon:'<polygon points="50,9 90,38 75,86 25,86 10,38"/>',
+ hexagon:'<polygon points="50,8 87,29 87,71 50,92 13,71 13,29"/>',
+ trapezoid:'<polygon points="30,21 70,21 90,82 10,82"/>'
+};
+function shapeIcon(id){return '<svg viewBox="0 0 100 100" class="shape-icon" aria-hidden="true" fill="#89b9d4" stroke="#457b9b" stroke-width="3.5" stroke-linejoin="round">'+shapePaths[id]+'</svg>'}
+const nums=[['一','yī'],['二','èr'],['三','sān'],['四','sì'],['五','wǔ'],['六','liù'],['七','qī'],['八','bā'],['九','jiǔ'],['十','shí']];
+const patterns=[
+ {seq:['🍎','🍌','🍎','🍌','🍎'],a:'🍌',opts:['🍇','🍌','🍎']},
+ {seq:['🔴','🔵','🔵','🔴','🔵'],a:'🔵',opts:['🔴','🟡','🔵']},
+ {seq:['🦖','🦕','🦖','🦕','🦖'],a:'🦕',opts:['🦕','🦖','🐊']},
+ {seq:['⭐','🌙','☀️','⭐','🌙'],a:'☀️',opts:['🌙','☀️','⭐']},
+ {seq:['🐱','🐱','🐶','🐱','🐱'],a:'🐶',opts:['🐱','🐹','🐶']},
+ {seq:['🍓','🍋','🍋','🍓','🍋'],a:'🍋',opts:['🍋','🍓','🍉']}
+];
+const app=document.querySelector('#app');
+let scores={};try{scores=JSON.parse(localStorage.getItem('littleL-progress-v1')||'{}')||{}}catch{}
+let g=null,idx=0,questions=[],locked=false,answer=null,showHint=false,deck=[],open=[],matched=new Set(),moves=0,timer=null,runId=0;
+function shuffle(items){let a=[...items];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function total(){return Object.values(scores).reduce((s,v)=>s+(Number(v)||0),0)}
+function updateScore(){document.querySelector('#totalScore').textContent='⭐ '+total()+' ดาว'}
+function saveStars(id,n){scores[id]=Math.max(scores[id]||0,n);try{localStorage.setItem('littleL-progress-v1',JSON.stringify(scores))}catch{}updateScore()}
+function stop(){runId++;if(timer)clearTimeout(timer);timer=null;if('speechSynthesis'in window)speechSynthesis.cancel()}
+function home(){
+ stop();g=null;
+ const entries=filterGames();
+ app.innerHTML='<section class="hero"><div class="heroText"><div class="eyebrow">Little L’s Learning Land</div><h1>สวัสดี นักผจญภัย!</h1><p>เล่นสนุก เรียนรู้ และสะสมดาวไปด้วยกัน</p></div><div class="heroArt" aria-hidden="true">🦕</div></section><div class="sectionhead"><div><h2>เลือกเกมที่อยากเล่น</h2><div class="sub">เกม '+Object.keys(lessons).length+' แบบ • ไม่จับเวลา • ลองใหม่ได้</div></div></div>'+
+ '<section class="filterbox" aria-label="ตัวกรองเกม"><div class="filtergroup types"><div class="filterlabel">Game Type · ประเภทเกม</div><div class="chips" role="group" aria-label="ประเภทเกม">'+gameTypes.map(type=>'<button class="chip'+(activeType===type?' active':'')+'" data-type="'+type+'" aria-pressed="'+(activeType===type)+'">'+(type==='All'?'All · ทั้งหมด':type)+'</button>').join('')+'</div></div><div class="filtergroup"><label class="filterlabel" for="ageFilter">Age Range · ช่วงอายุ</label><select id="ageFilter" class="age-select">'+ageRanges.map(a=>'<option value="'+a.value+'" '+(activeAge===a.value?'selected':'')+'>'+a.label+'</option>').join('')+'</select></div><button id="resetFilter" class="filter-reset">ล้างตัวกรอง</button></section>'+
+ '<div class="resultsbar" role="status"><span>พบ '+entries.length+' จาก '+Object.keys(lessons).length+' เกม</span><span>ช่วงอายุแนะนำ</span></div>'+
+ (entries.length?'<div class="cards">'+entries.map(([id,l])=>'<button class="tile" data-game="'+id+'"><div class="art" style="background:'+l.color+'">'+l.art+'</div><div class="tilebody"><div class="tilemeta"><span class="tag">'+l.tag+'</span><span class="age-badge">'+gameMeta[id].age.join('–')+' ปี</span></div><h3>'+l.name+'</h3><p>'+l.desc+'</p><div class="play"><span>เริ่มเล่น</span><span>'+(scores[id]?'⭐'.repeat(scores[id]):'▶')+'</span></div></div></button>').join('')+'</div>':'<div class="empty-state"><div class="empty-icon">🌱</div><h3>ยังไม่มีเกมในหมวดที่เลือก</h3><p>ลองเปลี่ยนประเภทเกมหรือช่วงอายุเพื่อค้นหาเกมอื่น</p><button id="emptyReset" class="primary">ดูเกมทั้งหมด</button></div>')+
+ '<div class="foot">สำหรับการเล่นกับผู้ปกครอง • ไม่มีโฆษณา ไม่มีการสมัครสมาชิก</div>';
+ app.querySelectorAll('[data-game]').forEach(b=>b.onclick=()=>start(b.dataset.game));
+ app.querySelectorAll('[data-type]').forEach(b=>b.onclick=()=>{activeType=b.dataset.type;home();const next=app.querySelector?.('[data-type="'+activeType+'"]');next?.focus?.()});
+ document.querySelector('#ageFilter').onchange=e=>{activeAge=e.target.value;home();document.querySelector('#ageFilter')?.focus?.()};
+ const reset=()=>{activeType='All';activeAge='all';home()};document.querySelector('#resetFilter').onclick=reset;
+ const empty=document.querySelector('#emptyReset');if(empty)empty.onclick=reset;
+ updateScore();
+}
+function speak(t){const notice=document.querySelector('#audioNotice');if(!('speechSynthesis'in window)){if(notice)notice.textContent='อุปกรณ์นี้ไม่รองรับเสียงอ่าน';return}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='zh-TW';u.rate=.75;const voices=speechSynthesis.getVoices();const voice=voices.find(v=>v.lang.toLowerCase().replace('_','-')==='zh-tw')||voices.find(v=>v.lang.toLowerCase().startsWith('zh'));if(voice)u.voice=voice;if(notice)notice.textContent=voice&&voice.lang.toLowerCase().replace('_','-')==='zh-tw'?'':'เสียงอ่านขึ้นอยู่กับเสียงภาษาจีนที่มีบนอุปกรณ์';u.onerror=()=>{if(notice)notice.textContent='ยังเล่นเสียงไม่ได้ ลองเปิดเสียงจีนในเครื่องหรือลองอีกครั้ง'};speechSynthesis.speak(u)}catch{if(notice)notice.textContent='อุปกรณ์นี้ยังเล่นเสียงไม่ได้'}}
+function optionsFrom(data,item){return shuffle([item,...shuffle(data.filter(x=>x!==item)).slice(0,2)])}
+function start(id){stop();g=id;idx=0;locked=false;answer=null;showHint=false;matched=new Set();open=[];moves=0;questions=[];
+ if(vocab[id]){const d=vocab[id];questions=shuffle(d).map(item=>({item,opts:optionsFrom(d,item)}))}
+ if(id==='numbers'){questions=shuffle(nums.map((item,i)=>({item,n:i+1}))).slice(0,8).map(q=>({...q,opts:optionsFrom(nums,q.item),emoji:shuffle(['🍎','⭐','🍓','🐟','🥚'])[0]}))}
+ if(id==='logic')questions=shuffle(patterns).map(q=>({...q,opts:shuffle(q.opts)}));
+ if(id==='memory'){deck=shuffle(shuffle(animals).slice(0,4).flatMap((a,i)=>[{id:i,a},{id:i,a}]));renderMemory();return}
+ renderQuestion()}
+function shell(progress,max,label){let l=lessons[g];return '<section class="game"><button class="back" id="back">‹ กลับไปเลือกเกม</button><div class="gamehead" style="background:'+l.color+'"><div><h2>'+l.name+'</h2><div class="sub">'+l.desc+'</div></div><span class="gameicon">'+l.icon+'</span></div><div class="progress" role="progressbar" aria-label="ความคืบหน้า" aria-valuenow="'+progress+'" aria-valuemin="0" aria-valuemax="'+max+'"><div style="width:'+(100*progress/max)+'%"></div></div><div class="status"><span>'+label+'</span><span>⭐ '+progress+' / '+max+'</span></div><div id="body" class="panel"></div></section>'}
+function renderQuestion(){const q=questions[idx],l=lessons[g];app.innerHTML=shell(idx+(locked?1:0),questions.length,'ภารกิจ '+(idx+1)+' / '+questions.length);document.querySelector('#back').onclick=home;let content='';
+ if(vocab[g]){const [word,py,th]=q.item;const prompts={animals:'เลือกสัตว์ให้ตรงกับคำศัพท์',colors:'ฟังเสียง แล้วเลือกสีที่ตรงกับคำศัพท์',body:'เลือกอวัยวะให้ตรงกับคำศัพท์',shapes:'เลือกรูปร่างให้ตรงกับคำศัพท์',weather:'เลือกภาพสภาพอากาศให้ตรงกับคำศัพท์'};content='<div class="prompt">'+prompts[g]+'</div><div class="word" lang="zh-Hant">'+word+'</div><div class="pinyin">'+py+'</div><button class="sound" id="speak">🔊 ฟังเสียง</button><div class="audioNotice" id="audioNotice" role="status"></div>'}
+ if(g==='numbers'){content='<div class="prompt">นับดูสิ มีทั้งหมดกี่ชิ้น?</div><div class="counting" aria-label="'+q.n+' ชิ้น">'+Array.from({length:q.n},()=>'<span>'+q.emoji+'</span>').join('')+'</div>'}
+ if(g==='logic'){content='<div class="prompt">สังเกตลำดับ แล้วเลือกภาพถัดไป</div><div class="sequence">'+q.seq.map(v=>'<span class="seqitem">'+v+'</span>').join('')+'<span class="seqitem blank">?</span></div>'}
+ content+='<div class="options" role="group" aria-label="ตัวเลือก">'+q.opts.map((o,i)=>{let right=g==='logic'?o===q.a:o===q.item;let cls=answer===i?(right?' good':' bad'):'';let label=g==='shapes'?shapeIcon(o[3]):g==='colors'?'<span class="colorball" style="background:'+o[3]+'"></span>':g==='numbers'?'<span class="zh">'+o[0]+'</span><span class="small">'+o[1]+'</span>':vocab[g]?o[3]:o;let title=vocab[g]?o[2]:g==='numbers'?o[0]:o;return '<button class="option'+cls+'" data-opt="'+i+'" aria-label="'+title+'" '+(locked?'disabled':'')+'>'+label+'</button>'}).join('')+'</div>';
+ if(locked){let detail=g==='logic'?'รูปแบบถัดไปคือ '+q.a:g==='numbers'?q.item[0]+' ('+q.item[1]+') = '+q.n:q.item[0]+' ('+q.item[1]+') = '+q.item[2];content+='<div class="feedback good" role="status">🎉 太棒了！ เก่งมาก!<br>'+detail+'</div><button class="primary" id="next">'+(idx===questions.length-1?'รับรางวัล':'ไปภารกิจต่อไป')+'</button>'}
+ else{if(answer!==null)content+='<div class="feedback bad" role="status">ไม่เป็นไร! 加油！ ลองอีกครั้งนะ</div>';content+='<button class="hint" id="hint">'+(showHint?'ซ่อนคำใบ้':'💡 ขอคำใบ้')+'</button>';if(showHint){let h=g==='logic'?'ลองดูว่าภาพช่วงแรกวนซ้ำอย่างไร':g==='numbers'?'ชี้นับทีละชิ้น แล้วเลือกเลขจีนที่ตรงกับจำนวน':q.item[2];content+='<div class="sub">'+h+'</div>'}}
+ document.querySelector('#body').innerHTML=content;app.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>{if(locked)return;answer=Number(b.dataset.opt);locked=g==='logic'?q.opts[answer]===q.a:q.opts[answer]===q.item;renderQuestion();if(locked&&g==='numbers')speak(q.item[0])});let b=document.querySelector('#speak');if(b)b.onclick=()=>speak(q.item[0]);let h=document.querySelector('#hint');if(h)h.onclick=()=>{showHint=!showHint;renderQuestion()};let n=document.querySelector('#next');if(n)n.onclick=()=>{idx++;locked=false;answer=null;showHint=false;if(idx>=questions.length)finish();else renderQuestion()}}
+function renderMemory(){app.innerHTML=shell(matched.size,4,'จับคู่สัตว์ '+matched.size+' / 4');document.querySelector('#back').onclick=home;document.querySelector('#body').innerHTML='<div class="prompt">เปิดการ์ด 2 ใบเพื่อจับคู่สัตว์</div><div class="memory">'+deck.map((c,i)=>{const m=matched.has(c.id),o=open.includes(i);return '<button class="'+(m?'matched':o?'open':'')+'" data-card="'+i+'" aria-label="'+(m||o?c.a[2]:'เปิดการ์ด '+(i+1))+'" '+(m||o||locked?'disabled':'')+'>'+(m||o?c.a[3]:'?')+'</button>'}).join('')+'</div><div class="sub">เปิดคู่ไปแล้ว '+moves+' ครั้ง</div><div class="audioNotice" id="audioNotice"></div>';app.querySelectorAll('[data-card]').forEach(b=>b.onclick=()=>flip(Number(b.dataset.card)))}
+function flip(i){if(locked||open.includes(i)||matched.has(deck[i].id))return;open.push(i);if(open.length===1){renderMemory();return}moves++;locked=true;const match=deck[open[0]].id===deck[open[1]].id;renderMemory();const id=runId;if(match)speak(deck[i].a[0]);timer=setTimeout(()=>{if(id!==runId)return;if(match)matched.add(deck[i].id);open=[];locked=false;timer=null;if(matched.size===4)finish();else renderMemory()},match?650:950)}
+function finish(){saveStars(g,3);let l=lessons[g];app.innerHTML='<section class="game"><div class="panel celebrate"><div class="result">🏆</div><h2>恭喜你！</h2><h2>เยี่ยมมาก นักผจญภัย!</h2><p>ผ่านเกม '+l.name+' แล้ว</p><div class="result" style="font-size:48px">⭐⭐⭐</div><p>ได้รับรางวัล 3 ดาว</p><div class="actions"><button class="primary" id="again">เล่นอีกครั้ง</button><button class="secondary" id="returnHome">กลับไปเลือกเกม</button></div></div></section>';document.querySelector('#again').onclick=()=>start(g);document.querySelector('#returnHome').onclick=home}
+document.querySelector('#homeLogo').onclick=home;home();
+</script>
+</body>
+</html>
